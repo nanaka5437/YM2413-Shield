@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Amplifier_Operational") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Amplifier_Operational.kicad_sym") (options "") (descr "KiCad 10 operational amplifier symbols"))
+	(lib (name "Device") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym") (options "") (descr "KiCad 10 device symbols"))
+	(lib (name "YM2413-Shield-rescue") (type "Legacy") (uri "${KIPRJMOD}/YM2413 Shield-rescue.lib") (options "") (descr ""))
+	(lib (name "MyLibParts") (type "Legacy") (uri "${KIPRJMOD}/MyLibParts.lib") (options "") (descr ""))
+)

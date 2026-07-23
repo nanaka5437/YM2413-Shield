@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name MyLibParts)(type KiCad)(uri "$(KIPRJMOD)/MyLibParts.pretty")(options "")(descr ""))
+)

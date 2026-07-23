@@ -1,0 +1,15 @@
+# KiCad user-interface state and temporary files
+*.kicad_prl
+*.lck
+~*.lck
+_autosave-*
+fp-info-cache
+
+# KiCad legacy/temporary backup files
+*.bak
+*.bck
+*.kicad_pcb-bak
+
+# Operating-system metadata
+Thumbs.db
+Desktop.ini
